@@ -2,5 +2,5 @@
 
 Table of content
 - Common issues
-  - Failed to install on Steam deck
+  - [Failed to install on Steam deck](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Common-Issues#failed-to-install-on-steam-deck)
   - Failed to install on any other distro than SteamOS
