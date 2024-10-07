@@ -8,7 +8,7 @@ Then you can install the [anime launcher](https://github.com/an-anime-team) repo
 ```bash
 flatpak remote-add --if-not-exists launcher.moe https://gol.launcher.moe/gol.launcher.moe.flatpakrepo
 ```
-You can now install the launcher either by searching `Babylonia Terminal` on your software manager of your distribution or by installing it with the following command :
+You can now install the launcher either by searching `Babylonia Terminal` on your software manager of your distribution or installing it with the following command :
 ```bash
 flatpak install moe.celica.BabyloniaTerminal
 ```
