@@ -1,3 +1,5 @@
+## Installing Babylonia Terminal via Flatpak
+
 To be able to install the flatpak version of the launcher, make sure that you have the flathub repository installed :
 ```bash
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
