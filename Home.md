@@ -1,8 +1,11 @@
 # Welcome to the Babylonia-terminal wiki!
 
 Table of content
+- CLI Specific
+  - [Launch options](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/CLI-Specific#launch-options)
 - Common issues
   - [Failed to install on Steam deck](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Common-Issues#failed-to-install-on-steam-deck)
   - [Failed to install on any other distro than SteamOS](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Common-Issues#failed-to-install-on-any-other-distro-than-steamos)
-- Flatpak
-  - [Installing Babylonia Terminal via Flatpak](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Flatpak#installing-babylonia-terminal-via-flatpak)
+- Installation
+  - [Installing via Flatpak](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Installation#installing-via-flatpak)
+  - [Installing CLI version](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Installation#installing-cli-version)
