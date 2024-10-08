@@ -16,6 +16,8 @@ Have fun!
 
 ## Installing CLI version
 
+Please before installing, check if you meet the [Compilation requirement](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Compilation-requirement)
+
 To install the cli version of the launcher, just start this command :
 
 ```bash
