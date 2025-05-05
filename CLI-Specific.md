@@ -37,7 +37,7 @@ The logs of the game are automatically added to the file `~/.babylonia-terminal/
 babylonia-terminal --logs
 ```
 
-## Show debug log
+## Show debug logs
 
 You can enable debugs messages by adding the `--debug` argument like this :
 ```bash
