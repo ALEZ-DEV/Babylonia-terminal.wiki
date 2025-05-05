@@ -9,4 +9,4 @@ Table of content
 - [Compilation requirement](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Compilation-requirement)
 - Installation
   - [Installing via Flatpak](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Installation#installing-via-flatpak)
-  - [Installing CLI version](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Installation#installing-cli-version)
+  - [Installing Non-Flatpak version](https://github.com/ALEZ-DEV/Babylonia-terminal/wiki/Installation#installing-cli-version)
